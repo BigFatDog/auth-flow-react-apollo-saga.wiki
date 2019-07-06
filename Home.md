@@ -9,8 +9,13 @@ Reduce react code. Simple code are robust and easy to reason.
 * No more `withConnect`, `withGraphQL`. 
 * No more `redux`, `reselect`. Components generally don't need such complication. System core components will still keep global state in `redux`.
 
-##GraphQL
-##Immer
+## GraphQL
+* GraphQL is the next default API design. It is adopted in an 'opt-in' fashion.
+
+## RxJS
+Single event streaming
+
+## Immer
 ### Interoperability
 Developers get constant reminders that they are not using 'pure javascript' with `immutablejs`, therefore cannot focus on business logic constantly. 
 `Immer` is adopted because developers always manipulate plain javascript objects.
