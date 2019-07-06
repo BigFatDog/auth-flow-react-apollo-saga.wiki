@@ -1,9 +1,14 @@
 # Design Principles
+* Less code
+* Pure functions are first class citizens.
+* Easy debugging
+
 ## React
 Reduce react code. Simple code are robust and easy to reason.
 * Use `hooks` instead of `Components`;
 * No more `withConnect`, `withGraphQL`. 
-* No more redux. 
+* No more `redux`, `reselect`. Components generally don't need such complication. System core components will still keep global state in `redux`.
+
 ##GraphQL
 ##Immer
 ### Interoperability
