@@ -11,6 +11,8 @@ Reduce react code. Simple code are robust and easy to reason.
 
 ## GraphQL
 * GraphQL is the next default API design. It is adopted in an 'opt-in' fashion.
+### Partial query caching
+Resource caching is especially valuable in a GraphQL server because it unlocks partial query caching — a design pattern that lets the GraphQL layer cache responses from underlying APIs and then assemble them into arbitrary query results without refetching from the server.
 
 ## RxJS
 Single event streaming
