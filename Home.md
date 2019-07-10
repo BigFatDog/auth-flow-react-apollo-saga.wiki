@@ -14,6 +14,10 @@ Reduce react code. Simple code are robust and easy to reason.
 ### Partial query caching
 Resource caching is especially valuable in a GraphQL server because it unlocks partial query caching — a design pattern that lets the GraphQL layer cache responses from underlying APIs and then assemble them into arbitrary query results without refetching from the server.
 
+Apollo caches static resources and get data from REST API for dynamic resources only:
+* getSeries, getEpisodes are static ones
+* getUserProgress will change along with time, therefore it is dynamic. 
+
 ## RxJS
 Single event streaming
 
