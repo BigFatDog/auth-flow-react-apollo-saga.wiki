@@ -40,3 +40,7 @@ Developers get constant reminders that they are not using 'pure javascript' with
 Performance is not a significant factor of this design. 
 ### Debugging
 `immutablejs` code are difficult to debug, while reducers that are in plain ES6 are easy to debug and test.
+
+## ReGL
+### Smooth Rendering
+We need to complete all of our updating and drawing before the browser wants to draw the next frame. With 60 frames a second, that works out to less than 17ms to do all of our calculations and updates.
