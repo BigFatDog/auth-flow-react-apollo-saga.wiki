@@ -11,7 +11,7 @@
 
 # Data structures & algorithms
 * N nodes
-* L prefix length
+* L prefix length, < 20
 * K completions
 * M frontend required list size
 ## Hashtable
@@ -23,3 +23,4 @@
 * Bottleneck: O(N)
 ![](https://prefixy.github.io/assets/trie-completions-search.png)
 * Search: O(L) + O(M) + O(K log K),
+* Limit prefix length: 20
