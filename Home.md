@@ -5,8 +5,10 @@
 
 # Technology Overview
 * React, Apollo, RxJS, Immer
-* Java, Redis
+* Java Server: Redis
+* Node Server: Express
 * MongoDB
+* Data Visualization: WebGL, D3, Canvas, SVG, WebWorker, Progressive Rendering
 
 ## React
 Reduce react code. Simple code are robust and easy to reason.
