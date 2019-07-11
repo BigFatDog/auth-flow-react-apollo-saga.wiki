@@ -10,6 +10,8 @@ Reduce react code. Simple code are robust and easy to reason.
 * No more `redux`, `reselect`. Components generally don't need such complication. System core components will still keep global state in `redux`.
 
 ## GraphQL
+### Universal Single Graph Data Layer
+![](https://www.apollographql.com/docs/apollo-server/index-diagram-ee7fbac9c0ca5b1dd6aef886bb695e63.svg)
 * GraphQL is the next default API design. It is adopted in an 'opt-in' fashion.
 ### Partial query caching
 Resource caching is especially valuable in a GraphQL server because it unlocks partial query caching — a design pattern that lets the GraphQL layer cache responses from underlying APIs and then assemble them into arbitrary query results without refetching from the server.
