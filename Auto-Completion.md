@@ -10,14 +10,14 @@
 * Relevant to the user.
 
 # Data structures & algorithms
-N nodes
-L prefix length
-K completions
+* N nodes
+* L prefix length
+* K completions
 ## Hashtable
-Search:  O(NL) + O(K log K) (sort).
-Space: N
-Bottleneck: O(N)
+* Search:  O(NL) + O(K log K) (sort).
+* Space: N
+* Bottleneck: O(N)
 ## Trie
-Search:   O(L) + O(N) + O(K log K),
-Bottleneck: O(N)
+* Search:   O(L) + O(N) + O(K log K),
+* Bottleneck: O(N)
 
