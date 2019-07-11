@@ -12,9 +12,10 @@ Reduce react code. Simple code are robust and easy to reason.
 ## GraphQL
 ### Universal Single Graph Data Layer
 ![](https://www.apollographql.com/docs/apollo-server/index-diagram-ee7fbac9c0ca5b1dd6aef886bb695e63.svg)
-* GraphQL is the next default API design. It is adopted in an 'opt-in' fashion.
 ### Partial query caching
 Resource caching is especially valuable in a GraphQL server because it unlocks partial query caching — a design pattern that lets the GraphQL layer cache responses from underlying APIs and then assemble them into arbitrary query results without refetching from the server.
+### Opt-in Adoption
+It is adopted in an 'opt-in' fashion. We can connect existing REST api to GraphQL
 
 Apollo caches static resources and get data from REST API for dynamic resources only:
 * getSeries, getEpisodes are static ones
