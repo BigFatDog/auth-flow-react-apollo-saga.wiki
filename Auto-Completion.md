@@ -15,12 +15,13 @@
 * K completions
 * M frontend required list size
 ## Hashtable
-* Search:  O(NL) + O(K log K) (sort).
+* Search:  O(NL) + O(K log K) (sort)
 * Space: N
 * Bottleneck: O(N)
 ## Trie
-* Search:   O(L) + O(N) + O(K log K),
+* Search:   O(L) + O(N) + O(K log K)
 * Bottleneck: O(N)
 ![](https://prefixy.github.io/assets/trie-completions-search.png)
 * Search: O(L) + O(M) + O(K log K),
 * Limit prefix length: 20
+Search:   O(1) + O(N) + O(K log K)
