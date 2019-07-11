@@ -3,6 +3,11 @@
 * Pure functions are first class citizens.
 * Easy debugging
 
+# Technology Overview
+* React, Apollo, RxJS, Immer
+* Java, Redis
+* MongoDB
+
 ## React
 Reduce react code. Simple code are robust and easy to reason.
 * Use `hooks` instead of `Components`;
