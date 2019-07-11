@@ -24,3 +24,4 @@
 * Search: O(L) + O(M) + O(K log K),
 * Limit prefix length: 20
 Search:   O(1) + O(N) + O(1)
+* Limit K < 50
