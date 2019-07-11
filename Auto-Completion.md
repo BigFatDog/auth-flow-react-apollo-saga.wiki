@@ -1,0 +1,19 @@
+# Terminology
+* prefix - What the user has typed so far.
+* completions - All possible ways a given prefix can be completed in order to form a valid word or phrase.
+* suggestions - The top ranked completions, which will be presented to the user.
+* score - An integer representing the popularity of a given completion.
+* selection - The suggestion that the user chooses or a new completion that the user submits.
+
+# Goals:
+* Fast read
+* Relevant to the user.
+
+# Data structures & algorithms
+N nodes
+L prefix length
+K completions
+## Hashtable
+Search:  O(NL) + O(K log K).
+Space: N
+
