@@ -19,7 +19,7 @@ Apollo caches static resources and get data from REST API for dynamic resources 
 * getSeries, getEpisodes are static ones
 * getUserProgress will change along with time, therefore it is dynamic. 
 
-### Opt-in Adoption
+### Incremental adoption
 It is adopted in an 'opt-in' fashion. We can connect existing REST api to GraphQL
 
 ## RxJS
