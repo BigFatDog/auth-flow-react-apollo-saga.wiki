@@ -35,3 +35,6 @@ Also need space for load factor
 # Redis
 * In-memory
 * Built-in data structure for prefix hash tree
+## List
+Search: O(1)
+Update: O(K), 2 round trips
