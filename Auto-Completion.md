@@ -44,4 +44,6 @@ Update: O(log K)
 Advantage: fewer round trips to Redis, less chance of concurrency issues, smaller payloads, a uniqueness guarantee, and non-blocking updates. Sorting is in database level rather then in application level
 * Add the new completion with the removed completion’s score plus 1.
 ![](https://prefixy.github.io/assets/bucket-limit.png)
-give more weight to fresh queries over stale queries,
+Give weight to fresh queries over stale queries.
+# Persistence
+Enable LRU in Redis to keep only popular data.
