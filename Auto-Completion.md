@@ -46,4 +46,7 @@ Advantage: fewer round trips to Redis, less chance of concurrency issues, smalle
 ![](https://prefixy.github.io/assets/bucket-limit.png)
 Give weight to fresh queries over stale queries.
 # Persistence
-Enable LRU in Redis to keep only popular data.
+* Enable LRU in Redis to keep only popular data.
+* MongoDB
+
+# Future Plan
