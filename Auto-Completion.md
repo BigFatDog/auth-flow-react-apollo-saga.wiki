@@ -29,3 +29,5 @@ Search:   O(1) + O(N) + O(1)
 ![](https://prefixy.github.io/assets/prefix-hash-tree.png)
 we map every node of the trie to a key in a hash. The hash takes up more space than the trie. This is because we lose the trie’s ability to share common characters of prefixes. 
 Also need space for load factor
+# Comparison
+![](https://prefixy.github.io/assets/big-o-summary.png)
