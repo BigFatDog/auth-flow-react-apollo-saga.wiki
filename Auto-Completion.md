@@ -38,3 +38,7 @@ Also need space for load factor
 ## List
 Search: O(1)
 Update: O(K), 2 round trips
+## Sorted Set
+Search: O(log K) 
+Update: O(log K)
+Advantage: fewer round trips to Redis, less chance of concurrency issues, smaller payloads, a uniqueness guarantee, and non-blocking updates. Sorting is in database level rather then in application level
