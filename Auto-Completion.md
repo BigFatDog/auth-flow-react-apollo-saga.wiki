@@ -31,3 +31,7 @@ we map every node of the trie to a key in a hash. The hash takes up more space t
 Also need space for load factor
 ## Comparison
 ![](https://prefixy.github.io/assets/big-o-summary.png)
+
+# Redis
+* In-memory
+* Built-in data structure for prefix hash tree
