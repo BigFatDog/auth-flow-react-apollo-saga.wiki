@@ -50,3 +50,4 @@ Give weight to fresh queries over stale queries.
 * MongoDB
 
 # Future Plan
+Find Mongodb disk spack and Redis memory usage ratio to reduce cache miss.
